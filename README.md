@@ -1,6 +1,6 @@
 <div align="center">
-
 # 🛒 Retail Sales Analysis using SQL Server
+</div>
 ## 📑 Table of Contents
 
 1. [Project Overview](#-project-overview)
