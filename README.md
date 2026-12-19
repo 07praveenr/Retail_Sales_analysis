@@ -1,7 +1,9 @@
 <div align="center">
-# 🛒 Retail Sales Analysis using SQL Server
+
+<h1><b>🛒 Retail Sales Analysis using SQL Server</b></h1>
+
 </div>
-## 📑 Table of Contents
+📑 Table of Contents
 
 1. [Project Overview](#-project-overview)
 2. [Objectives](#-objectives)
